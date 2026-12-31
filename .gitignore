@@ -1,0 +1,10 @@
+# 开发期间的测试脚本、日志与临时编译产物（不进入版本库）
+tools/
+dist/
+release/TouchpadSwitch-v1.0/
+
+# Visual Studio / 用户缓存
+.vs/
+*.user
+*.suo
+*.log
